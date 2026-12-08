@@ -1,16 +1,16 @@
 TY  - JOUR
-TI  - The impact of rainfall changes on soil bacterial and fungal communities in Pinus yunnanensis
-AU  - Lin Wang
-AU  - Qiong Dong
-AU  - Shaojie Zheng
-AU  - Xingze Li
-AU  - Huiping Zeng
-AU  - Yu Chen
-AU  - Shunrou Shi
-JO  - Frontiers in Microbiology
-PY  - 2025
-DO  - 10.3389/fmicb.2025.1613698
-UR  - https://openalex.org/W4411970285
-AB  - Introduction: To explore the differences in soil bacterial and fungal community characteristics under Pinus yunnanensis forests with different rainfall amounts, natural Pinus yunnanensis forests in Guangnan County (GN), Jianshui County (JS), and Yuanjiang County (YJ) of Yunnan Province, China, were selected as the research objects. Methods: Three 20 × 20 standard plots were set up for each forest stand. The antioxidant system of Pinus yunnanensis seedlings in different plots was determined, and high-throughput sequencing technology was used to analyze soil bacteria and fungi. Results: The results showed that during the growth process of Pinus yunnanensis, the activities of SOD and POD, as well as the content of Pro, were highest in GN, while the content of SP was highest in the YJ. Significant differences were found in the α-diversity of soil bacterial and fungal communities among regions (p < 0.05). Specifically, for soil bacteria, the Shannon, Chao1, and ACE (Abundance-based Coverage Estimator) indices were highest in GN and lowest in JS; for fungi, the Chao1 and ACE indices were highest in YJ and lowest in JS. The dominant phyla of soil bacterial communities in GN and JS regions were Acidobacteria, Proteobacteria, and Chloroflexia, whereas in the YJ region were Acidobacteria, Verrucomicrobiota, and Proteobacteria. The dominant phyla of soil fungal communities across all regions were Basidiomycota and Ascomycota. Through the comparison of Tax4Fun and FUNGuild functions, it was found that more than 80% of the main functions of soil bacteria in various regions are related to metabolism. Soil fungi were primarily of the Symbiotroph nutritional functional types, and the main functional group was Ectomycorrhizal fungi. In addition, changes in rainfall had minimal effect on the functional abundance of soil bacterial communities but had a more significant impact on the functional abundance of fungal communities. Discussion: In summary, the soil bacterial community diversity and richness index of Pinus yunnanensis in the GN region is the highest, and the bacterial phylum related to plant growth and Symbiotroph fungi account for the highest proportion. This study elucidated the response mechanism of Pinus yunnanensis to changes in rainfall from a microbial perspective, providing a theoretical basis for their growth being regulated by rainfall.
-N1  - Level: A; Score: 154; Source: OpenAlex
+TI  - The community structure and diversity characteristics of soil fungi in Minjiang River Estuary Wetland
+AU  - Maxiao Zhang
+AU  - Li YANG
+AU  - Lixian ZHANG
+AU  - Jialong GUO
+AU  - Pingping Guo
+AU  - Hui PAN
+AU  - Lili Zhou
+JO  - ACTA AGRICULTURAE UNIVERSITATIS JIANGXIENSIS
+PY  - 2024
+DO  - 10.3724/aauj.2024071
+UR  - https://openalex.org/W4400741952
+AB  - Objective This study aims to explore the community structure and diversity characteristics of soil fungi under different vegetation types in the estuary wetland of Minjiang River in Fujian Province，and to provide scientific basis for measuring the health status of the estuary wetland ecosystem. Method The typical vegetation types（Kandelia obovata，Phragmites australis，Cyperus malaccensis）in the Minjiang River estuary were taken as the research objects（with bare flat as the control），and the ITS high-throughput sequencing technology was used to compare the structure and diversity of fungal communities in the surface soil of wetlands with different vegetation types. Result At the phylum level，the dominant phylum of fungi in barel flat and Phragmites australis community was Chytridiomycota，and the dominant phylum of Kandelia candel and Cyperus malaccensis community was Ascomycota. At the class level，Lobulomycetes dominated in barel flat，and Rhizophydiomycetes dominated in Kandelia candel，Phragmites australis and Cyperus malaccensis communities. At the order level，Lobulomycetales dominated in barel flat，and Rhizophydiales dominated in Kandelia candel，Phragmites australis and Cyperus malaccensis communities. At the family level，Lobulomycetales_fam_Incertae_sedis was the dominant family in barel flat，and Rhizophydiales_fam_Incertae_sedis was the dominant family in Kandelia candel，Phragmites australis and Cyperus malaccensis. At the genus level，Lobulomycetales_gen_Incertae_sedis was dominant in barel flat，and Rhizophydiales_gen_Incertae_sedis was dominant in Kandelia obovata，Phragmites australis and Cyperus malaccensis communities. At the species level，Lobulomycetales sp.was the dominant species in barel flat，and Rhizophydiales sp.was the dominant species in Kandelia candel，Phragmites australis and Cyperus malaccensis communities. The Observed species，Chao1，Shannon and Simpson of different vegetation coverage communities were all in the order of Phragmites australis>Cyperusmalaccensis>Kandelia candel>barel flat. There were significant differences in the richness and diversity of fungi between barel flat and the other three wetlands with vegetation coverage（P<0.05）. Conclusion The presence or absence of vegetation cover and the different types of vegetation cover have an impact on the structure and diversity of fungal communities in the surface wetland of the Minjiang River Estuary. Planting vegetation with beneficial soil fungal richness and diversity is conducive to the development of the structure and functional groups of soil fungal communities in the Minjiang River Estuary Wetland towards a healthy and beneficial direction.
+N1  - Level: A; Score: 120; Source: OpenAlex
 ER  -
