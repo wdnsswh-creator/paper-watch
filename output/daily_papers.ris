@@ -1,15 +1,19 @@
 TY  - JOUR
-TI  - Long-term high nitrogen input negatively affected the surface soil microbial diversity and carbon fixing enzyme activities in wetland.
-AU  - Chao Gong
-AU  - Meng-Ting Li
-AU  - Yan-Yu Song
-AU  - Shao-Fen Long
-AU  - Shou-Yang Luo
-AU  - Chang-Chun Song
-JO  - Journal of Environmental Management
-PY  - 2026
-DO  - 10.1016/j.jenvman.2026.131550
-UR  - https://www.semanticscholar.org/paper/ca81865aef4c54cdb208360a60b9c2e53961940c
-AB  - Wetland ecosystems are typically nitrogen (N)-limited, rendering soil microbes and enzymes highly sensitive to exogenous N inputs. Clarifying the responses of soil microbes and enzyme activities to long-term N enrichment is crucial for elucidating the structural and functional evolution of wetland ecosystems under global change. In this study, a long-term field experiment was conducted to study the effects of 11 years of N addition on wetland soil microbial abundance, community structure, residual carbon (C) content, and enzyme activity in the Sanjiang Plain, Northeast China. Additionally, the aboveground vegetation removal with/without high N input (24 g N m-2 a-1) treatments were established to assess vegetation effects. Our results showed that the bacterial Chao1 and Shannon indices decreased with increasing N input in the surface soil (0-15 cm). Compared with the controls, high N input significantly increased bacterial Pielou's evenness index and residual C content in the surface soil, while concurrently reducing fungal residual C. Meanwhile, vegetation removal without N addition significantly decreased the fungal Chao1 index and increased the bacterial Pielou's evenness index in surface soil, indicating that vegetation can greatly affect wetland soil microbial diversity. N input, vegetation removal and their combined treatments significantly suppressed Rubisco activity in the subsurface soil (15-30 cm) relative to the controls, indicating a decline in the potential C assimilation capacity of microorganisms. Our study highlights that 11 years of high N (24 g N m-2 a-1) accumulation could impair wetland soil microbial diversity and weaken the C fixation potential of the microbiome. In summary, N pollution should be alleviated to maintain and improve the structure and function of wetland ecosystems.
-N1  - Level: B; Score: 120; Source: Semantic Scholar
+TI  - Variation of soil microbial communities on the shores of lake Daihai and their potential use as biomarkers
+AU  - Yaxin Zheng
+AU  - Yan Zhang
+AU  - Pengfei Wang
+AU  - Jin Chen
+AU  - Fansheng Li
+AU  - Daolong Xu
+AU  - Hanting Qu
+AU  - Xinyan Liu
+AU  - Haijing Liu
+AU  - Yuying Bao
+JO  - CATENA
+PY  - 2025
+DO  - 10.1016/j.catena.2025.108809
+UR  - https://openalex.org/W4407457719
+AB  - Despite significant progress in current research on the microbial structure in the soils on the shores of saline and freshwater lakes, the factors that drive the compositional structure of soil microbial communities on the shores of brackish lakes, as well as the processes of microbial community assembly, remain unknown. This study examined the spatial distribution of soil microbial communities on the shores of Lake Daihai, China, as well as their diversity and composition. In addition, it explored the environmental factors affecting these communities and their potential microbial functions. Illumina MiSeq high-throughput sequencing technology was the main tool of this study, the microbial community composition on the lakeside in different directions and along different distance gradients. Specifically, the focus was on differences in abundance and structural diversity. The diversity analysis and phylogenetic analysis showed that the microbial communities distributed in different directions were different and those along different distance gradients were not significantly different, but some microbial communities still have preferences. Microbial community assembly in the DLN is dominated by deterministic processes, and the other directions are dominated by stochastic processes. Linear discriminant analysis effect size and molecular ecological network analysis revealed that the network complexity of DLW was lower than that of the other three directions, and the presence of some unique taxa in the lakeshore soil, indicating that environmental factors have a key role in shaping microbial communities, and these taxa could therefore serve as potential soil biomarkers. At the same time, it was found that biomarker diversity varied significantly among species inhabiting different habitats, and different types of microorganisms were shown to function as a cohesive collective in the soil. Multiple regression analysis and partial Mantel test indicated that the soil microbial diversity and composition were driven by environmental factors such as pH, salinity, available potassium, available phosphorus and sulfur (AK, AP, and S), and that microbial flora played an important role in soil nutrient cycling. In summary, this study revealed the distribution pattern and assembly process of microbial communities in the lakeside soil of Lake Daihai and the environmental factors affecting them. The results obtained deepen our insights into the microbial communities in arid lakeside wetland ecosystems and are significant for their stewardship and conservation.
+N1  - Level: A; Score: 127; Source: OpenAlex
 ER  -
