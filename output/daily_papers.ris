@@ -1,19 +1,13 @@
 TY  - JOUR
-TI  - Variation of soil microbial communities on the shores of lake Daihai and their potential use as biomarkers
-AU  - Yaxin Zheng
-AU  - Yan Zhang
-AU  - Pengfei Wang
-AU  - Jin Chen
-AU  - Fansheng Li
-AU  - Daolong Xu
-AU  - Hanting Qu
-AU  - Xinyan Liu
-AU  - Haijing Liu
-AU  - Yuying Bao
-JO  - CATENA
-PY  - 2025
-DO  - 10.1016/j.catena.2025.108809
-UR  - https://openalex.org/W4407457719
-AB  - Despite significant progress in current research on the microbial structure in the soils on the shores of saline and freshwater lakes, the factors that drive the compositional structure of soil microbial communities on the shores of brackish lakes, as well as the processes of microbial community assembly, remain unknown. This study examined the spatial distribution of soil microbial communities on the shores of Lake Daihai, China, as well as their diversity and composition. In addition, it explored the environmental factors affecting these communities and their potential microbial functions. Illumina MiSeq high-throughput sequencing technology was the main tool of this study, the microbial community composition on the lakeside in different directions and along different distance gradients. Specifically, the focus was on differences in abundance and structural diversity. The diversity analysis and phylogenetic analysis showed that the microbial communities distributed in different directions were different and those along different distance gradients were not significantly different, but some microbial communities still have preferences. Microbial community assembly in the DLN is dominated by deterministic processes, and the other directions are dominated by stochastic processes. Linear discriminant analysis effect size and molecular ecological network analysis revealed that the network complexity of DLW was lower than that of the other three directions, and the presence of some unique taxa in the lakeshore soil, indicating that environmental factors have a key role in shaping microbial communities, and these taxa could therefore serve as potential soil biomarkers. At the same time, it was found that biomarker diversity varied significantly among species inhabiting different habitats, and different types of microorganisms were shown to function as a cohesive collective in the soil. Multiple regression analysis and partial Mantel test indicated that the soil microbial diversity and composition were driven by environmental factors such as pH, salinity, available potassium, available phosphorus and sulfur (AK, AP, and S), and that microbial flora played an important role in soil nutrient cycling. In summary, this study revealed the distribution pattern and assembly process of microbial communities in the lakeside soil of Lake Daihai and the environmental factors affecting them. The results obtained deepen our insights into the microbial communities in arid lakeside wetland ecosystems and are significant for their stewardship and conservation.
-N1  - Level: A; Score: 127; Source: OpenAlex
+TI  - Soil Microbial Community Differentiation Across Cultivated Morchella Strains and Its Associations with Resource Utilization and Yield
+AU  - Wanwan Yu
+AU  - Xiaoju Hua
+AU  - Lan Di
+AU  - Xiaodong Wang
+JO  - Journal of Fungi
+PY  - 2026
+DO  - 10.3390/jof12120941
+UR  - https://openalex.org/W7250375006
+AB  - Morel (Morchella spp.) productivity varies substantially among cultivated strains, yet the belowground ecological processes associated with strain-specific differences remain poorly understood. Here, eight cultivated Morchella strains were grown under the same field management conditions to investigate variation in yield, soil physicochemical properties, extracellular enzyme activities, and soil fungal and bacterial communities. Our results showed that Morchella yield differed significantly among strains, with A2216LM producing the highest mean yield (19,676.50 kg/ha). Soil inorganic nitrogen, dissolved organic carbon (DOC), soil organic matter (SOM), and β-glucosidase (GC) and β-xylosidase (XYS) activities differed among strains. A2216LM had the highest NH4+-N and SOM contents, whereas A2401LM showed the highest DOC content and GC and XYS activities. Both fungal and bacterial α-diversity differed among strains (p < 0.05), with the highest fungal richness in YGF3_2 and bacterial richness in BDGS. Fungal community composition showed clearer differentiation among strains than bacterial community composition. Structural equation modeling revealed significant associations among soil physicochemical gradients, microbial community attributes, extracellular enzyme activities, and Morchella yield. Specifically, soil physicochemical gradients were positively associated with GC (path coefficient = 0.65), XYS (0.64), and yield (0.67), whereas XYS was negatively associated with yield (−0.63). These findings highlight the importance of jointly considering soil resource conditions and microbial processes in Morchella cultivation and provide insights into strain evaluation and cultivation management.
+N1  - Level: B; Score: 115; Source: OpenAlex
 ER  -
